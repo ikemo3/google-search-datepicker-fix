@@ -21,7 +21,7 @@
     "test:ci": "vitest run"
   },
   "devDependencies": {
-    "@types/chrome": "0.3.9",
+    "@types/chrome": "0.3.10",
     "@types/node": "^26.6.11",
     "date-fns": "4.4.0",
     "oxfmt": "^0.81.0",
