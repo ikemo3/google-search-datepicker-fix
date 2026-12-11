@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@types/chrome": "0.3.10",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "date-fns": "4.4.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
